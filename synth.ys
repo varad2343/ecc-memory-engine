@@ -1,0 +1,8 @@
+# Generic (technology-independent) Yosys synthesis sanity check
+read_verilog ecc_encoder.v ecc_decoder.v ecc_memory.v fault_injector.v ecc_scrubber.v ecc_err_log.v ecc_hard_fault.v ecc_csr_apb.v ecc_engine_top.v
+hierarchy -check -top ecc_engine_top
+proc
+select -assert-none t:$dlatch t:$adlatch t:$dlatchsr
+synth -flatten -top ecc_engine_top
+check -assert
+stat

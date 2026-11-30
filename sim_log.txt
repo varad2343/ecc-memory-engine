@@ -1,0 +1,18 @@
+T1  APB register access : PASS
+T2  clean write/read, 256 words : PASS
+T3  single-bit fault, all 39 bits : PASS
+T4  double-bit fault, all 741 pairs : PASS
+T5  persistent fault: scrub-on-read, double+rewrite : PASS
+T6  background scrubber, 64 faulty words : PASS
+  info: 2992 user reads, 18 blocked scrub write-backs, 185 scrub/user collisions, 3 stale reads
+T7  scrubber vs user traffic, interval 0 : PASS
+T8  stuck-at cell -> hard fault : PASS
+T9  error log contents and overflow : PASS
+T10 interrupts: status, enable, W1C : PASS
+T11 random fault campaign, 5000 reads : PASS
+  info: campaign corrected 2550, detected-uncorrectable 2450
+T12 error counters + clear : PASS
+------------------------------------------------------------
+checks: 6301
+ALL TESTS PASSED
+tb_ecc_engine.v:765: $finish called at 346966000 (1ps)
