@@ -1,5 +1,7 @@
 # SEC-DED ECC Memory Protection Engine with Fault Injection, v2
 
+![ecc-memory-engine technical overview](docs/figure.jpg)
+
 32-bit data words protected by a (39,32) extended Hamming code (single-error
 correction, double-error detection), with a 256-word RAM, a background
 scrubber, an error log, stuck-bit (hard-fault) detection, a fault injector and
